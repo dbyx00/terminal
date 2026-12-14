@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cutefish-terminal\n"
 "Report-Msgid-Bugs-To: https://github.com/cutefishos\n"
-"POT-Creation-Date: 2026-10-31 16:05+0800\n"
+"POT-Creation-Date: 2026-12-14 14:08+0100\n"
 "PO-Revision-Date: 2026-10-31 16:05+0800\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -85,6 +85,10 @@ msgstr "Destello al sonar la campana"
 msgid "Warn Before Pasting Multiple Lines"
 msgstr "Advertir antes de pegar varias líneas"
 
+#: src/settingsdialog.cpp
+msgid "Select Text Without Holding Shift"
+msgstr "Seleccionar texto sin pulsar Shift"
+
 #. TRANSLATORS: a font size in points.
 #: src/settingsdialog.cpp src/terminalwindow.cpp
 #, python-brace-format
@@ -122,7 +126,7 @@ msgstr "Mostrar en el administrador de archivos"
 msgid "Copy"
 msgstr "Copiar"
 
-#: src/terminalpage.cpp src/terminalwindow.cpp
+#: src/terminalpage.cpp src/terminalwindow.cpp src/terminalwindowdialogs.cpp
 msgid "Paste"
 msgstr "Pegar"
 
@@ -186,32 +190,10 @@ msgstr "Cancelar"
 msgid "OK"
 msgstr "Aceptar"
 
-#: src/terminalwindow.cpp cutefish-terminal.desktop
+#: src/terminalwindow.cpp src/terminalwindowdialogs.cpp
+#: cutefish-terminal.desktop
 msgid "Terminal"
 msgstr "Terminal"
-
-#: src/terminalwindow.cpp
-msgid "Runs a shell and the programs started in it."
-msgstr "Ejecuta un shell y los programas que se inician en él."
-
-#: src/terminalwindow.cpp
-msgid "Open this link?"
-msgstr "¿Abrir este enlace?"
-
-#: src/terminalwindow.cpp
-msgid "Open"
-msgstr "Abrir"
-
-#: src/terminalwindow.cpp
-#, python-brace-format
-msgid "Paste {n} line?"
-msgid_plural "Paste {n} lines?"
-msgstr[0] "¿Pegar {n} línea?"
-msgstr[1] "¿Pegar {n} líneas?"
-
-#: src/terminalwindow.cpp
-msgid "Paste this line and press Enter?"
-msgstr "¿Pegar esta línea y pulsar Enter?"
 
 #: src/terminalwindow.cpp
 msgid "About Terminal"
@@ -296,3 +278,26 @@ msgstr "Mover pestaña a la izquierda"
 #: src/terminalwindow.cpp
 msgid "Move Tab Right"
 msgstr "Mover pestaña a la derecha"
+
+#: src/terminalwindowdialogs.cpp
+msgid "Runs a shell and the programs started in it."
+msgstr "Ejecuta un shell y los programas que se inician en él."
+
+#: src/terminalwindowdialogs.cpp
+msgid "Open this link?"
+msgstr "¿Abrir este enlace?"
+
+#: src/terminalwindowdialogs.cpp
+msgid "Open"
+msgstr "Abrir"
+
+#: src/terminalwindowdialogs.cpp
+#, python-brace-format
+msgid "Paste {n} line?"
+msgid_plural "Paste {n} lines?"
+msgstr[0] "¿Pegar {n} línea?"
+msgstr[1] "¿Pegar {n} líneas?"
+
+#: src/terminalwindowdialogs.cpp
+msgid "Paste this line and press Enter?"
+msgstr "¿Pegar esta línea y pulsar Enter?"
